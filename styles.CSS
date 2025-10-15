@@ -1,0 +1,136 @@
+/* Aqui se almacenan los Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #121212, #1c2526);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: #e0e0e0;
+}
+
+/* Contenedor principal */
+.container {
+    text-align: center;
+    background: rgba(10, 10, 15, 0.95);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    max-width: 1000px;
+    width: 100%;
+}
+
+/* Encabezado */
+header {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.5em;
+    color: #a0a0a0;
+    font-weight: normal;
+    text-align: center;
+}
+
+/* Cuadrícula de botones */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+}
+
+/* Estilo de los botones */
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: linear-gradient(45deg, #1e3c72, #2a5298);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #3b5998;
+    width: 200px; 
+}
+
+/* Animación al pasar el cursor */
+.button:hover {
+    background: linear-gradient(45deg, #3b5998, #4b6bb7);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Efecto de brillo en hover */
+.button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.15),
+        transparent
+    );
+    transition: 0.4s;
+}
+
+.button:hover::before {
+    left: 100%;
+}
+
+/* Estilo para el contenedor del canvas */
+#canvas-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+}
+
+/* Responsividad */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.2em;
+    }
+
+    .button {
+        font-size: 1em;
+        padding: 10px 15px;
+        width: 100%; 
+    }
+
+    .button-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+}

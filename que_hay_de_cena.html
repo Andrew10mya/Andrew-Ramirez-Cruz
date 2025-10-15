@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué hay de cena?</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>¿Qué hay de cena?</h1>
+        <div id="canvas-container" style="margin: 20px auto; text-align: center;"></div>
+        <a href="index.html" class="button">Regresar</a>
+    </div>
+    <script>
+        function setup() {
+            let canvas = createCanvas(400, 400);
+            canvas.parent('canvas-container');
+            
+            // --- 1. Wooden Table Background ---
+            background(186, 145, 20); // Darker wooden table color
+            
+            // --- 2. Plate ---
+            stroke(0, 0, 0); // Black border for the plate
+            strokeWeight(2);
+            fill(200, 200, 200); // Light grey color for the plate
+            ellipse(200, 200, 350, 350); // Outer edge of the plate
+            fill(240, 240, 240); // Slightly lighter inner plate
+            ellipse(200, 200, 300, 300); // Inner part of the plate
+            
+            noStroke(); // No border for the food items
+            
+            // --- 3. Food Items (from your second code block) ---
+            
+            // Bacon/Meat Slices
+            fill(150, 60, 60); // Meaty reddish-brown color
+            rect(100, 250, 180, 25);
+            rect(100, 220, 190, 20);
+            
+            // Fried Egg White
+            fill(255, 255, 255); // White
+            ellipse(200, 200, 100, 120);
+            
+            // Fried Egg Yolk
+            fill(255, 200, 0); // Yellow/Orange
+            ellipse(200, 200, 45, 45);
+        }
+        
+        function draw() {
+            // The draw loop is not needed for this static drawing
+        }
+    </script>
+</body>
+</html>

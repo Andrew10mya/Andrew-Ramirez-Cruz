@@ -1,0 +1,106 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Implementación y Despliegue de Proyectos Gráficos</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define la fuente Inter y un fondo con degradado suave */
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f0f4f8 0%, #e0e7f0 100%);
+            min-height: 100vh;
+        }
+        /* Estilos para el grid de botones en mobile */
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem; /* Espaciado entre botones */
+        }
+        /* Estilo personalizado para el botón */
+        .button {
+            transition: all 0.3s ease;
+            transform: translateY(0);
+        }
+        .button:hover {
+            transform: translateY(-3px); /* Efecto 3D al pasar el mouse */
+            box-shadow: 0 15px 30px -5px rgba(50, 50, 93, 0.25), 0 8px 16px -8px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center p-8">
+
+    <div class="container max-w-4xl w-full bg-white p-8 md:p-12 rounded-2xl shadow-2xl">
+        <header class="text-center mb-10 border-b pb-6 border-gray-200">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-blue-700 leading-tight tracking-tight">
+                Portafolio de Proyectos Gráficos
+            </h1>
+            <h2 class="text-xl md:text-2xl font-semibold text-gray-600 mt-2">
+                Realizado por: JOSE ANDREW RAMIREZ CRUZ
+            </h2>
+            <!-- <p class="text-gray-500 mt-2 italic">Colección de dibujos interactivos creados con p5.js</p> -- ¡Línea eliminada! -->
+        </header>
+
+        <main>
+            <div class="button-grid">
+                <!-- Tarjeta de Proyecto 1: Muñeco de nieve -->
+                <a href="muñeco_de_nieve_que_saluda.html" class="button flex flex-col items-center p-6 bg-white border border-blue-200 rounded-xl shadow-lg hover:bg-blue-50">
+                    <span class="text-4xl mb-2">⛄</span>
+                    <span class="text-lg font-bold text-gray-800">Muñeco de nieve que saluda</span>
+                    <span class="text-sm text-gray-500 mt-1">Animación</span>
+                </a>
+                
+                <!-- Tarjeta de Proyecto 2: Día nevado soleado -->
+                <a href="dia_nevado_soleado.html" class="button flex flex-col items-center p-6 bg-white border border-blue-200 rounded-xl shadow-lg hover:bg-blue-50">
+                    <span class="text-4xl mb-2">☀️</span>
+                    <span class="text-lg font-bold text-gray-800">Día nevado soleado</span>
+                    <span class="text-sm text-gray-500 mt-1">Escena estática</span>
+                </a>
+                
+                <!-- Tarjeta de Proyecto 3: Cena -->
+                <a href="que_hay_de_cena.html" class="button flex flex-col items-center p-6 bg-white border border-blue-200 rounded-xl shadow-lg hover:bg-blue-50">
+                    <span class="text-4xl mb-2">🍳</span>
+                    <span class="text-lg font-bold text-gray-800">¿Qué hay de cena?</span>
+                    <span class="text-sm text-gray-500 mt-1">Dibujo simple</span>
+                </a>
+                
+                <!-- Tarjeta de Proyecto 4: Dientes de conejo -->
+                <a href="dientes_de_conejo.html" class="button flex flex-col items-center p-6 bg-white border border-blue-200 rounded-xl shadow-lg hover:bg-blue-50">
+                    <span class="text-4xl mb-2">🐰</span>
+                    <span class="text-lg font-bold text-gray-800">Dientes de conejo</span>
+                    <span class="text-sm text-gray-500 mt-1">Retrato simple</span>
+                </a>
+
+                <!-- Tarjeta de Proyecto 5: Rana -->
+                <a href="rana.html" class="button flex flex-col items-center p-6 bg-white border border-blue-200 rounded-xl shadow-lg hover:bg-blue-50">
+                    <span class="text-4xl mb-2">🐸</span>
+                    <span class="text-lg font-bold text-gray-800">Rana</span>
+                    <span class="text-sm text-gray-500 mt-1">Ilustración</span>
+                </a>
+
+                <!-- Tarjeta de Proyecto 6: Sol que explota -->
+                <a href="sol_que_explota.html" class="button flex flex-col items-center p-6 bg-white border border-blue-200 rounded-xl shadow-lg hover:bg-blue-50">
+                    <span class="text-4xl mb-2">💥</span>
+                    <span class="text-lg font-bold text-gray-800">Sol que explota</span>
+                    <span class="text-sm text-gray-500 mt-1">Animación</span>
+                </a>
+
+                <!-- Tarjeta de Proyecto 7: Nubes que se separan -->
+                <a href="nubes_que_se_separan.html" class="button flex flex-col items-center p-6 bg-white border border-blue-200 rounded-xl shadow-lg hover:bg-blue-50">
+                    <span class="text-4xl mb-2">☁️</span>
+                    <span class="text-lg font-bold text-gray-800">Nubes que se separan</span>
+                    <span class="text-sm text-gray-500 mt-1">Animación</span>
+                </a>
+                
+                <!-- Tarjeta de Proyecto 8: Estrella fugaz -->
+                <a href="estrella_fugaz.html" class="button flex flex-col items-center p-6 bg-white border border-blue-200 rounded-xl shadow-lg hover:bg-blue-50">
+                    <span class="text-4xl mb-2">🌠</span>
+                    <span class="text-lg font-bold text-gray-800">Estrella fugaz</span>
+                    <span class="text-sm text-gray-500 mt-1">Animación</span>
+                </a>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

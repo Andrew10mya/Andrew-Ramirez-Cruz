@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dientes de conejo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Dientes de conejo</h1>
+        <div id="canvas-container" style="margin: 20px auto; text-align: center;"></div>
+        <a href="index.html" class="button">Regresar</a>
+    </div>
+    <script>
+        function setup() {
+            let canvas = createCanvas(400, 400);
+            canvas.parent('canvas-container');
+            background(255);
+            var eye = 15;
+            var largodiente = 20;
+            ellipse(150, 70, 60, 120);  // left ear
+            ellipse(240, 70, 60, 120);  // right ear
+            ellipse(200, 170, 150, 150);    // face
+            fill(0, 0, 0);
+            ellipse(170, 150, eye, eye);  // left eye
+            ellipse(230, 150, eye, eye);  // right eye
+            line(150, 200, 250, 200);   // mouth
+            noFill();
+            rect(185, 200, 15, largodiente); // left tooth
+            rect(200, 200, 15, largodiente); // right tooth
+        }
+    </script>
+</body>
+</html>

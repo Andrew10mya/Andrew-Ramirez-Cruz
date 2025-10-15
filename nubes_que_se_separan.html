@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nubes que se separan</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Nubes que se separan</h1>
+        <div id="canvas-container" style="margin: 20px auto; text-align: center;"></div>
+        <a href="index.html" class="button">Regresar</a>
+    </div>
+    <script>
+        let leftX = 150;
+        let rightX = 250;
+        let sunRadius = 100;
+        function setup() {
+            let canvas = createCanvas(400, 400);
+            canvas.parent('canvas-container');
+            noStroke();
+        }
+        function draw() {
+            background(184, 236, 255);
+            fill(255, 170, 0);
+            ellipse(200, 100, sunRadius, sunRadius);
+            // clouds 
+            fill(255, 255, 255);
+            // left cloud
+            ellipse(leftX, 150, 126, 97);
+            ellipse(leftX+62, 150, 70, 60);
+            ellipse(leftX-62, 150, 70, 60);
+            // right cloud
+            ellipse(rightX, 100, 126, 97);
+            ellipse(rightX+62, 100, 70, 60);
+            ellipse(rightX-62, 100, 70, 60);
+            leftX += -1;
+            rightX += 1;
+            sunRadius += 2;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sol que Explota</title>
+    <!-- Load Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load p5.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+    <style>
+        /* Custom styles to ensure the canvas fits the container */
+        #canvas-container canvas {
+            display: block;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4" style="font-family: 'Inter', sans-serif;">
+    <div class="bg-white p-8 rounded-xl shadow-2xl max-w-lg w-full text-center">
+        <!-- Título actualizado para el nuevo dibujo -->
+        <h1 class="text-3xl font-extrabold text-orange-600 mb-6">Sol que Explota</h1>
+        
+        <!-- Canvas container -->
+        <div id="canvas-container" class="mb-6 flex justify-center"></div>
+        
+        <!-- Botón para regresar al menú principal (color actualizado) -->
+        <a href="index.html" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-sm text-white bg-orange-600 hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-orange-500 transition duration-150 ease-in-out">
+            Regresar
+        </a>
+    </div>
+
+    <script>
+        // Variables globales para la animación del sol
+        var sunSize = 20;
+
+        function setup() {
+            // Crea un canvas de 400x400 y lo adjunta al div
+            let canvas = createCanvas(400, 400);
+            canvas.parent('canvas-container');
+            noStroke(); // Para un look más limpio sin bordes negros
+        }
+
+        function draw() {
+            // Fondo: Cielo azul
+            background(82, 222, 240);
+            
+            // Sol: Círculo amarillo
+            fill(255, 204, 0);
+            ellipse(200, 298, sunSize, sunSize);
+            
+            // El sol crece en cada fotograma
+            sunSize = sunSize + 1;
+            
+            // Tierra/Pasto: Rectángulo verde
+            fill(76, 168, 67);
+            rect(0, 300, 400, 100);
+
+            // Lógica para reiniciar la animación (el "sol explota")
+            // Si el sol es más grande que el canvas (600px), reinicia el tamaño a 20.
+            if (sunSize > 600) {
+                sunSize = 20;
+            }
+        }
+    </script>
+</body>
+</html>
